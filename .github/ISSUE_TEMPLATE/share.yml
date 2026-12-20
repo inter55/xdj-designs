@@ -6,13 +6,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Attach the `.xdjshare` file made by XDJ Mod Studio (Community > Share your look > Save share file).
-        It only holds colour and layout numbers and the words you typed.
+        XDJ Mod Studio fills this in for you (Community > Share your look > Send it in).
+        It only holds colour and layout numbers and the words you typed. Every design is checked by hand.
   - type: textarea
-    id: file
+    id: share
     attributes:
-      label: Share file
-      description: Drag the .xdjshare file here.
+      label: Design
+      description: Filled in by the app. Don't change it.
+      render: json
     validations:
       required: true
   - type: checkboxes

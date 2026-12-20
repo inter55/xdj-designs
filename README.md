@@ -24,7 +24,7 @@ names, and copies of someone else's design without the remix credit.
 
 ## For the maintainer
 
-    python tools/community_check.py DESIGNS_FOLDER --add submitted.xdjshare [--pick]
-
-checks the file with the app's own rules, stores it, updates `index.json`
-(`--pick` = pick of the week). The check also runs on every pull request.
+Open a submission issue, look at the design (paste the JSON into the app's
+share file if you want to see it), then add the label **approved** (and
+**pick** first, if it should be the pick of the week). The bot checks it,
+adds it and closes the issue. A refused design gets a comment saying why.
