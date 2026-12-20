@@ -1,0 +1,17 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: designs}
+      - uses: actions/checkout@v4
+        with: {repository: inter55/xdj-mod-studio, path: app}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy pillow
+      - name: check every design with the app's own rules
+        run: |
+          if [ -f app/tools/community_check.py ]; then python app/tools/community_check.py designs
+          else echo "::warning::the app release with tools/community_check.py is not public yet; skipped"; fi
