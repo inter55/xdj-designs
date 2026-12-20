@@ -48,7 +48,10 @@ def check(folder):
 
 def add(folder, src, pick=False):
     raw = open(src, "rb").read()
-    s = C.parse(raw)                                   # refuses anything unsafe
+    try:
+        s = C.parse(raw)                               # refuses anything unsafe
+    except C.ShareError as e:
+        sys.exit(f"REFUSED: {e}")
     rel = f"shares/{s['name']}.xdjshare"
     os.makedirs(os.path.join(folder, "shares"), exist_ok=True)
     dst = os.path.join(folder, rel)
