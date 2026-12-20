@@ -43,6 +43,13 @@
    "name": "neon-night",
    "sha256": "0e2598df3181ec7ca66b4f3338baec468ea64b46faa72fc5cc9b5f91b9227d1c",
    "added": "2026-12-15"
+  },
+  {
+   "file": "shares/studio-day.xdjshare",
+   "kind": "view",
+   "name": "studio-day",
+   "sha256": "cd814d76d0f60f662267b8fa27e4033b50d6861103888ecb14a5aa9289be188d",
+   "added": "2026-12-20"
   }
  ]
 }
